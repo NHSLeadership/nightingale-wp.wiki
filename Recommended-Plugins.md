@@ -1,0 +1,1 @@
+You can use Jetpack's [widget visibility feature](https://jetpack.com/support/widget-visibility/) or the [widget logic plugin](https://en-gb.wordpress.org/plugins/widget-logic/) to control which widgets show on which page.
