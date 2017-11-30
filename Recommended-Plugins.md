@@ -10,7 +10,7 @@ This plugin detects if a retina display is being used and, if so, uses the appro
 This is probably the most user-friendly option, but Jetpack is quite a heavyweight plugin and not everyone wants to connect to wordpress.com.
 
 ### The [Widget Logic](https://en-gb.wordpress.org/plugins/widget-logic/) plugin.
-In theory, this is the most flexible option, but I couldn't get it to work on any theme! If it works for you, then look no further.
+In theory, this is the most flexible option, but I couldn't get it to work on any theme! If it works for you, then look no further (as long as you don't mind writing some basic PHP code).
 
 ### The [Widget Context](https://wordpress.org/plugins/widget-context/) plugin.
 This is a good compromise between the above two options - and it definitely works!
