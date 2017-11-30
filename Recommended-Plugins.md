@@ -1,7 +1,7 @@
 ## To control which widgets are shown on which posts/pages:
 
 ### Jetpack's [Widget Visibility](https://jetpack.com/support/widget-visibility/) feature.
-This is probably the most user-friendly option, but it's quite a heavyweight plugin not everyone wants to connect to wordpress.com.
+This is probably the most user-friendly option, but Jetpack is quite a heavyweight plugin and not everyone wants to connect to wordpress.com.
 
 ### The [Widget Logic](https://en-gb.wordpress.org/plugins/widget-logic/) plugin.
 In theory, this is the most flexible option, but I couldn't get it to work on any theme! If it works for you, then look no further.
