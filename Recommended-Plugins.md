@@ -1,3 +1,9 @@
+## To display retina images:
+
+[WP Retina 2x](https://wordpress.org/plugins/wp-retina-2x/)
+
+This plugin detects if a retina display is being used and, if so, uses the appropriate images. All you have to do, apart from installing and activating it, is make sure you have retina-ready images (i.e. double resolution) with @2x in their file names (e.g. logo@2x.png) and make sure they are in the same folder as the standard images, which should have the same name as the retina images minus the @2x part (e.g. logo.png).
+
 ## To control which widgets are shown on which posts/pages:
 
 ### Jetpack's [Widget Visibility](https://jetpack.com/support/widget-visibility/) feature.
