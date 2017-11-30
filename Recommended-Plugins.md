@@ -1,1 +1,3 @@
 You can use Jetpack's [widget visibility feature](https://jetpack.com/support/widget-visibility/) or the [widget logic plugin](https://en-gb.wordpress.org/plugins/widget-logic/) to control which widgets show on which page.
+
+With the latter, each widget in the dashboard has a Widget Logic box, into which you can enter any valid PHP code such as `is_home()` or `!is_page('about')`. The plugin documentation explains it well.
