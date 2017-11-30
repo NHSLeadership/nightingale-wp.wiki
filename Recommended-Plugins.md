@@ -1,3 +1,7 @@
+## For creating forms
+
+[Gravity Forms](http://www.gravityforms.com/) (GF) is pretty-much the defacto forms application for WordPress, and with good reason. The Nightingale-WP theme is compatible with GF, and all your forms will be correctly styled.
+
 ## To display retina images:
 
 [WP Retina 2x](https://wordpress.org/plugins/wp-retina-2x/)
