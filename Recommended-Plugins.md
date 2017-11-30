@@ -9,7 +9,8 @@ In theory, this is the most flexible option, but I couldn't get it to work on an
 ### The [Widget Context](https://wordpress.org/plugins/widget-context/) plugin.
 This is a good compromise between the above two options - and it definitely works!
 Using the `Target by URL` option, I was able to have category and tag widgets displayed where I wanted with the following logic:
-```/category/*
+```
+/category/*
 /tag/*
 /evaluation-reports
 ```
