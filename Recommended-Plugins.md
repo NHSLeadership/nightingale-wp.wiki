@@ -1,4 +1,4 @@
-## For creating forms
+## For creating forms:
 
 [Gravity Forms](http://www.gravityforms.com/) (GF) is pretty-much the defacto forms application for WordPress, and with good reason. The Nightingale-WP theme is compatible with GF, and all your forms will be correctly styled if you use it.
 
