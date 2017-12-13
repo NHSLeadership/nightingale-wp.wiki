@@ -1,4 +1,5 @@
 Each sub-menu has a panel containing a **header**, a **description**, a **button**, and any number of sub-menu items.
+
 To configure a sub-menu:
 1. In Screen Options, check "CSS Classes" option.
 2. Go to WordPress dashboard > Appearance > Menus.
