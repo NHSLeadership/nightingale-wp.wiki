@@ -1,4 +1,4 @@
-Each sub-menu has a panel containing a **header**, a **description**, optional primary and secondary **buttons**, and any number of sub-menu items.
+Each sub-menu has a panel containing a **header**, a **description**, optional primary and secondary **buttons**, and any number of links.
 
 To configure a sub-menu:
 1. In Screen Options, check "CSS Classes" option.
