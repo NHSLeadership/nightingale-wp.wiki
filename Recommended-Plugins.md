@@ -10,7 +10,7 @@ This plugin detects if a retina display is being used and, if so, uses the appro
 
 ## To control which widgets are shown on which posts/pages:
 
-### The [Widget Context](https://wordpress.org/plugins/widget-context/) plugin.
+[Widget Context](https://wordpress.org/plugins/widget-context/)
 Using the `Target by URL` option, I was able to have category and tag widgets displayed where I wanted with the following logic:
 ```
 /category/*
@@ -20,5 +20,5 @@ Using the `Target by URL` option, I was able to have category and tag widgets di
 
 ## To add standard blocks to the WordPress post/page editor:
 
-### The [Advanced Custom Fields Pro](https://www.advancedcustomfields.com/pro) plugin.
+[Advanced Custom Fields Pro](https://www.advancedcustomfields.com/pro)
 Allows fields to be set up such as _header_, _leading-paragraph_, image, etc. and then grouped into pre-defined sets so that posts/pages contain all the necessary elements, properly styled.
