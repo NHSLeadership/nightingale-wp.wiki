@@ -13,7 +13,8 @@ This plugin detects if a retina display is being used and, if so, uses the appro
 [Widget Context](https://wordpress.org/plugins/widget-context/)
 
 Using the `Target by URL` option, I was able to have category and tag widgets displayed where I wanted with the following logic:
-```/category/*
+```
+/category/*
 /tag/*
 /evaluation-reports
 ```
