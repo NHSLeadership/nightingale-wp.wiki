@@ -13,8 +13,7 @@ This plugin detects if a retina display is being used and, if so, uses the appro
 [Widget Context](https://wordpress.org/plugins/widget-context/)
 
 Using the `Target by URL` option, I was able to have category and tag widgets displayed where I wanted with the following logic:
-```
-/category/*
+```/category/*
 /tag/*
 /evaluation-reports
 ```
@@ -23,4 +22,4 @@ Using the `Target by URL` option, I was able to have category and tag widgets di
 
 [Advanced Custom Fields Pro](https://www.advancedcustomfields.com/pro)
 
-Allows fields to be set up such as _header_, _leading-paragraph_, image, etc. and then grouped into pre-defined sets so that posts/pages contain all the necessary elements, properly styled.
+Allows fields to be set up such as _header_, _leading-paragraph_, _image_, etc. and then grouped into pre-defined sets so that posts/pages contain all the necessary elements, properly styled.
